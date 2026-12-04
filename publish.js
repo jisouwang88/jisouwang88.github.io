@@ -37,9 +37,9 @@ var emails = [
 ];
 
 var urls=[
+	'dcuwkxebo.cc',
 	'quesmwkv.cc',
 	'lbdqpyzm.cc',
-	'zmgjfftx.cc',
 ];                                                                                                                  
 
 var JumpPage="https://52cgw19.net";
