@@ -42,7 +42,7 @@ var urls=[
 	'lbdqpyzm.cc',
 ];                                                                                                                  
 
-var JumpPage="https://52cgw19.net";
+var JumpPage="https://52cgw20.net";
 
 var newestUrls = [];
 
