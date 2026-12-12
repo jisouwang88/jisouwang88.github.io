@@ -37,9 +37,9 @@ var emails = [
 ];
 
 var urls=[
+	'zvnbbuaq.cc',
 	'dcuwkxebo.cc',
 	'quesmwkv.cc',
-	'lbdqpyzm.cc',
 ];                                                                                                                  
 
 var JumpPage="https://52cgw20.net";
