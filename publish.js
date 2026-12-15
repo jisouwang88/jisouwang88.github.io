@@ -42,7 +42,7 @@ var urls=[
 	'quesmwkv.cc',
 ];                                                                                                                  
 
-var JumpPage="https://52cgw20.net";
+var JumpPage="https://heiliaoshe14.net";
 
 var newestUrls = [];
 
