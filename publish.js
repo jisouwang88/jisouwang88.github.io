@@ -37,9 +37,9 @@ var emails = [
 ];
 
 var urls=[
+	'ouithtryl.cc',
 	'zvnbbuaq.cc',
 	'dcuwkxebo.cc',
-	'quesmwkv.cc',
 ];                                                                                                                  
 
 var JumpPage="https://heiliaoshe14.net";
